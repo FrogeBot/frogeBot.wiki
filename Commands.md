@@ -39,6 +39,22 @@ name: # Can be changed to any string
   description: # Description to be shown in the default help command
 ```
 
+A template script command can be found in in `commands/template.js`. This acts as a base for commands as this code is required for the command handler to successfully initiate the command.
+```js
+require("dotenv").config()
+
+async function cmdFunc(msg, args, startTime) {
+    // Command code goes here.
+    // msg: The discord.js Message object which called the function
+    // args: The string of supplied command arguments
+    // startTime: The unix timestamp of when the command was called.
+}
+
+module.exports = {
+    cmdFunc
+}
+```
+
 ### Image commands
 Image commands are used when a command utilises Jimp or GraphicsMagick/ImageMagick processing but requires no extra code
 They are simple to set up
