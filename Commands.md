@@ -45,14 +45,14 @@ They are simple to set up
 ```yaml
 name: # Can be changed to any string
   type: image
-  library: # String,, either "jimp" or "magick"
-  r: (input:0) || 8
-  r_type: int
+  library: # Either "jimp" or "magick"
+  r: # Value or array separated by "||". "(input)" replaced with args string and "(input:n)" replaced with the word at the index n. (e.g. "8 || (input:0)")
+  r_type: # One of: "int", "num", "int>0", "num>0", "str". Will use furthest right option set in r which meets the type requirement.
   list:
-    - pixelate:
-        params:
-          - (r)
-  title: Blur
-  category: Image
-  description: "Pixelates the supplied image (usage: `pixelate [amount = 0+]`)"
+    - method: # Can be any jimp or magick method (if no params required skip the ":")
+        params: # If params are required for the method then supply them as an array
+          - parameter # If set to "(r)" it will be replaced with the computed value of r
+  title: # Title to show in the output
+  category: # Category to be shown under in the default help command
+  description: # Description to be shown in the default help command
 ```
