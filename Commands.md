@@ -36,5 +36,5 @@ name:
   type: script
   path: # Path to the js file
   category: # Category to be shown under in the default help command
-  description: # Description to be under in the default help command
+  description: # Description to be shown in the default help command
 ```
