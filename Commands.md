@@ -49,10 +49,17 @@ name: # Can be changed to any string
   r: # Value or array separated by "||". "(input)" replaced with args string and "(input:n)" replaced with the word at the index n. (e.g. "8 || (input:0)")
   r_type: # One of: "int", "num", "int>0", "num>0", "str". Will use furthest right option set in r which meets the type requirement.
   list:
-    - method: # Can be any jimp or magick method (if no params required skip the ":")
+    - method: # Can be any jimp or magick method (if no params required skip the ":" and remove the "params" key and array)
         params: # If params are required for the method then supply them as an array
           - parameter # If set to "(r)" it will be replaced with the computed value of r
   title: # Title to show in the output
   category: # Category to be shown under in the default help command
   description: # Description to be shown in the default help command
 ```
+----
+### Extra information
+#### Custom image methods
+- `canvasScale` - Crops the image by a factor of it's size (Params: `[Number scaleFactor]`) *Note: Jimp only*
+- `addBackground` - Adds a colour background (Params: `[Number width, Number height, String colour, Number x, Number y]`) *Note: Jimp only*
+- `jpeg` - Applies JPEG compression (Params: `[Number quality]`) *Note: Magick only*
+- `square` - Crops image to a square *Note: Jimp only*
