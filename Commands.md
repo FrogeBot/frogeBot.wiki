@@ -1,7 +1,7 @@
 # Command configuration
 Commands can be created, either using scripts or by using template-able command types in `commands.yml`
 
-The available command types are `script` and `image`.
+The available command types are `script`, `image` and `music`.
 
 An example `script` command
 ```yaml
@@ -26,6 +26,15 @@ blur:
   title: Blur
   category: Image
   description: "Blurs the supplied image (usage: `blur [amount = 0+]`)"
+```
+
+An example `music` command
+```yaml
+play:
+  type: music
+  action: play
+  category: Music
+  description: Play a song
 ```
 
 ### Script commands
@@ -69,6 +78,17 @@ name: # Can be changed to any string
         params: # If params are required for the method then supply them as an array
           - parameter # If set to "(r)" it will be replaced with the computed value of r
   title: # Title to show in the output
+  category: # Category to be shown under in the default help command
+  description: # Description to be shown in the default help command
+```
+
+### Music commands
+Music commands allow you to control music playback
+They are simple to set up
+```yaml
+name: # Can be changed to any string
+  type: music
+  action: # Action to be carried out. Any of play, next, stop, disconnect, queue, nowPlaying, remove, shuffle
   category: # Category to be shown under in the default help command
   description: # Description to be shown in the default help command
 ```
