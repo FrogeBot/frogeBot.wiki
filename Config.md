@@ -49,9 +49,18 @@
 ### Misc
 `ENABLE_SUPER_SECRET_TROLE_COMMANDS` (Default: `false`) Whether or not to enable fake commands (e.g. booba). *Earliest version v0.10.0*
 
+### Music
+`MUSIC_ENABLED` (Default: `false`) Whether or not to enable music commands
+`YOUTUBE_API_KEY` (Default: `""`) Youtube Data API v3 API key (required for music commands)
+`MSG_VIBING` (Default: `""`) The message to show when a music command runs
+`MSG_UNVIBING` (Default: `""`) The message to show when a music error occurs
+`SKIP_PERCENT` (Default: `50`) The percentage of listeners required to skip
+`USE_MUSIC_ROLE` (Default: `true`) Whether to to enable use of a role for music mod commands
+`MUSIC_ROLE_NAME` (Default: `DJ`) The name of the role to use for music mod commands
+
 ----
 
-**.env.example** (v0.10.0)
+**.env.example** (v0.12.2)
 ```
 TOKEN=
 CMD_PREFIX=+
@@ -78,4 +87,12 @@ WEB_SAVE_MINS=30
 WEB_REFRESH_CACHE=false
 
 ENABLE_SUPER_SECRET_TROLE_COMMANDS=false
+
+MUSIC_ENABLED=false
+YOUTUBE_API_KEY=
+MSG_VIBING=
+MSG_UNVIBING=
+SKIP_PERCENT=50
+USE_MUSIC_ROLE=true
+MUSIC_ROLE_NAME=DJ
 ```
