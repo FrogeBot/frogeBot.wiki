@@ -51,11 +51,17 @@
 
 ### Music
 `MUSIC_ENABLED` (Default: `false`) Whether or not to enable music commands. *Earliest version v0.12.0*
+
 `YOUTUBE_API_KEY` (Default: `""`) Youtube Data API v3 API key (required for music commands). *Earliest version v0.12.0*
+
 `MSG_VIBING` (Default: `""`) The message to show when a music command runs. *Earliest version v0.12.0*
+
 `MSG_UNVIBING` (Default: `""`) The message to show when a music error occurs. *Earliest version v0.12.0*
+
 `SKIP_PERCENT` (Default: `50`) The percentage of listeners required to skip. *Earliest version v0.12.0*
+
 `USE_MUSIC_ROLE` (Default: `true`) Whether to to enable use of a role for music mod commands. *Earliest version v0.12.0*
+
 `MUSIC_ROLE_NAME` (Default: `DJ`) The name of the role to use for music mod commands. *Earliest version v0.12.0*
 
 ----
